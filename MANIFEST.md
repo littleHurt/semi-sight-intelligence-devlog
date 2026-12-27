@@ -1,11 +1,11 @@
 # Manifest
 
-Source commit: a64cdd83371f718a747ca838d26b7ff41faca530
+Source commit: 1877618acc2a592d9f4d47e3a4740af2783536c7
 
 | file | sha256 |
 |---|---|
 | `LICENSE` | 91831dbd4901d202ac6d67edd335a3713fd6f0730f239cac8bd4429a4f2abf1c |
-| `README.md` | e9bf5949bc5819eb60d15d650ab0519f44877e0e061b2ce6c110195ed4a2b553 |
+| `README.md` | a31730cb12d33acb7a58ab7693ec9e6f99166210354510325df37dd23b61580a |
 | `docs/domain-references.md` | 7ad7303a25555a77ac3c0cc0337c7465fd9ed73dc546b7e1fc9e32b40bd1daa4 |
 | `docs/governance.md` | e7da16c5ae9ade3932475e2adb22d9ae30bd34193ee70ffffcb955865a1f60f0 |
 | `docs/overview.md` | 0831fb7423a0884e149818d91ac12ccddb2cf4310f84cc70e89075f8734d5ee0 |

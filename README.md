@@ -16,7 +16,7 @@ conclusion, and can be deployed, checked and torn down by one tool. These are go
 ## Where the work is
 
 Work has been carried out on the design, the interface contracts and a series of verification probes; some of it still has open
-items. Next come the remaining planning tasks (licence policy, dataset, plan amendment), then a thin end-to-end path: data, a
+items. Next come the remaining planning tasks (choosing the dataset and authorizing the first milestone), then a thin end-to-end path: data, a
 small model, inference, a diagnostic report and its evidence files.
 
 ## What is here
@@ -61,8 +61,8 @@ Read-only portfolio: no commercial use, and no use, copying or redistribution wi
 **目標：**在 CPU 上執行經過驗證的模型，由確定性的代理解釋輸出，保存每個結論背後的證據，並能以單一工具部署、檢查與拆除。
 以上是目標，**實際執行元件尚未建置**。
 
-**目前進度：**已進行設計、介面契約與一系列驗證探針的工作，其中部分仍有未結事項。接下來是其餘的規劃工作（授權政策、資料集、
-計畫修訂），然後是最小的端到端流程（資料、小型模型、推論、診斷報告與證據檔）。
+**目前進度：**已進行設計、介面契約與一系列驗證探針的工作，其中部分仍有未結事項。接下來是其餘的規劃工作（資料集選定與
+第一個里程碑的授權），然後是最小的端到端流程（資料、小型模型、推論、診斷報告與證據檔）。
 
 **開發方式：**本專案與 AI 程式代理（Claude Code）協作開發。我負責代理所遵循的規則、裁決設計取捨並驗收成果；代理負責閱讀、
 量測、提案與實作。
