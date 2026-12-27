@@ -47,7 +47,7 @@ During an interview process I can give a live walk-through of the private reposi
 
 ## License
 
-Read-only. See [LICENSE](LICENSE).
+Read-only portfolio: no commercial use, and no use, copying or redistribution without permission. See [LICENSE](LICENSE).
 
 ---
 
@@ -69,4 +69,4 @@ Read-only. See [LICENSE](LICENSE).
 
 **現場說明：**面試流程中，我可以現場展示並說明私有 repository，請透過[部落格](https://passintotheiris.blogspot.com/)聯絡。
 
-**授權：**僅供閱讀與連結，詳見 [`LICENSE`](LICENSE)。
+**授權：**本專案是求職作品集，僅供閱讀與連結；不得商用，未經書面同意不得使用、重製、複製或轉載。第三方內容依其原授權。詳見 [`LICENSE`](LICENSE)。
