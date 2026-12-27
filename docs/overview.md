@@ -1,6 +1,7 @@
 # Purpose and architecture
 
-Everything on this page is a goal, a requirement or a plan. It is not a description of a working system.
+Everything on this page is a goal, a requirement or a plan, except the state column under *Planned units*, which says what has
+been written. It is not a description of a working system.
 
 ## Purpose
 
@@ -27,11 +28,11 @@ implementation is chosen only when evidence about the whole system supports it, 
 
 | unit | role | state |
 |---|---|---|
-| environment probe | detect environment, resources and artifacts | not built |
-| inference | verified CPU inference with ONNX | not built |
-| agent | deterministic routing and the diagnostic report | not built |
+| environment probe | detect environment, resources and artifacts | only a preflight inside the deployment tool; unit not built |
+| inference | verified CPU inference with ONNX | first version written, unfinished |
+| agent | deterministic routing and the diagnostic report | first version of the rule-based report, unfinished; routing not built |
 | retrieval package build | a read-only retrieval package | not built, later release |
-| deployment tool | deploy, verify, tear down, clean up | not built |
+| deployment tool | deploy, verify, tear down, clean up | first version written, unfinished |
 | contracts package | canonical schemas and fixtures; not a runtime | schemas written; package not built |
 | MCP server, UI, LLM adapters | optional | not built, not activated |
 

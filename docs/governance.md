@@ -31,5 +31,5 @@ them come from rules I worked out in an earlier project of mine,
 
 ## What I changed
 
-The process grew heavy during the verification phase. For the implementation phase it is lighter: one authorization, one plan and
-one independent review for each milestone, with the full decision workflow kept for shared or hard-to-reverse choices.
+The process grew heavy during the verification phase. For the implementation phase it is lighter: one authorization and one plan
+for each milestone, at least one independent review, with the full decision workflow kept for shared or hard-to-reverse choices.
