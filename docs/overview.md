@@ -30,7 +30,7 @@ implementation is chosen only when evidence about the whole system supports it, 
 |---|---|---|
 | environment probe | detect environment, resources and artifacts | only a preflight inside the deployment tool; unit not built |
 | inference | verified CPU inference with ONNX | first version written, unfinished |
-| agent | deterministic routing and the diagnostic report | first version of the rule-based report, unfinished; routing not built |
+| agent | deterministic routing and the diagnostic report | first version of the rule-based report with measured map quantities, unfinished; routing not built |
 | retrieval package build | a read-only retrieval package | not built, later release |
 | deployment tool | deploy, verify, tear down, clean up | first version written, unfinished |
 | contracts package | canonical schemas and fixtures; not a runtime | schemas written; package not built |

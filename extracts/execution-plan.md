@@ -1,6 +1,6 @@
 # Execution plan
 
-This is a plan. Its dates are targets, and what it describes is not built unless the text says so. Codes such as T1-02, OSF-EVID-06 or OR-0276 are identifiers of tasks, open items and decisions in the private repository. The text was written before the first milestone (M1); work on M1 has since been carried out, with open items.
+This is a plan. Its dates are targets, and what it describes is not built unless the text says so. Codes such as T1-02, OSF-EVID-06 or OR-0276 are identifiers of tasks, open items and decisions in the private repository. The text was written before the first milestone (M1); work on M1 and M2 has since been carried out, with open items.
 
 Sections "2. Ahead", "3. How a milestone is run", "4. Assigned open items", "5. When to re-plan" of `docs/execution_plan.md` in the private repository, copied unchanged; the rest of that file is not published.
 

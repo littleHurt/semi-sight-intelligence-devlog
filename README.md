@@ -11,14 +11,16 @@ what is planned, what work has been carried out and how the work is governed.
 ## What the project aims to be
 
 A system that runs a verified model on a CPU, explains its output with a deterministic agent, records the evidence behind each
-conclusion, and can be deployed, checked and torn down by one tool. These are goals. A first thin version of some runtime parts has been written; it is
+conclusion, and can be deployed, checked and torn down by one tool. These are goals. A first version of some runtime parts has been written; it is
 **unfinished**, and the other parts are not built.
 
 ## Where the work is
 
-Work has been carried out on the design, the interface contracts, a series of verification probes and the first implementation
-milestone, a thin end-to-end path: data, a small model, inference, a diagnostic report, its evidence files and one command to
-deploy, verify and tear down. Some of this work still has open items. The second milestone in the plan has not started.
+Work has been carried out on the design, the interface contracts, a series of verification probes and two implementation
+milestones. The first built a thin end-to-end path: data, a small model, inference, a diagnostic report, its evidence files and one
+command to deploy, verify and tear down. The second added measured quantities of the wafer map and some defect names to the report,
+more checks on recorded runs and handling of failed and interrupted runs. Some of this work still has open items. The third
+milestone in the plan has not started.
 
 ## What is here
 
@@ -62,9 +64,10 @@ Read-only portfolio: no commercial use, and no use, copying or redistribution wi
 **目標：**在 CPU 上執行經過驗證的模型，由確定性的代理解釋輸出，保存每個結論背後的證據，並能以單一工具部署、檢查與拆除。
 以上是目標。部分執行元件已寫出第一版的最小流程，**尚未完成**，其餘尚未建置。
 
-**目前進度：**已進行設計、介面契約、一系列驗證探針，以及第一個實作里程碑的工作。第一個里程碑是最小的端到端流程
-（資料、小型模型、推論、診斷報告、證據檔，以及部署、檢查與拆除的單一指令）。其中部分仍有未結事項。
-計畫中的第二個里程碑尚未開始。
+**目前進度：**已進行設計、介面契約、一系列驗證探針，以及兩個實作里程碑的工作。第一個里程碑是最小的端到端流程
+（資料、小型模型、推論、診斷報告、證據檔，以及部署、檢查與拆除的單一指令）。第二個里程碑在報告中加入晶圓圖的量測數字
+與部分缺陷名稱、對執行紀錄增加更多檢查，並處理失敗與中斷的執行。其中部分仍有未結事項。
+計畫中的第三個里程碑尚未開始。
 
 **開發方式：**本專案與 AI 程式代理（Claude Code）協作開發。我負責代理所遵循的規則、裁決設計取捨並驗收成果；代理負責閱讀、
 量測、提案與實作。
